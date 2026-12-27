@@ -5,7 +5,7 @@
 
 I build mobile apps with Flutter, and I'm taking Dart further, into the backend services behind them.
 
-<picture><img src="assets/portfolio.svg" height="48" alt="Explore my universe"></picture>
+<a href="https://seyhasuos-portfolio.vercel.app/"><img src="assets/portfolio.svg" height="48" alt="Explore my universe: portfolio"></a>
 
 ### Start here
 
