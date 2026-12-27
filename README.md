@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/header-mobile.svg">
-  <img src="assets/header.svg" width="100%" alt="Seyha Suos, Senior Flutter Developer. Flutter is the sun, with Dart, Java, Python, JavaScript and PostgreSQL in orbit.">
+  <img src="assets/header.svg" width="100%" alt="Seyha Suos, Senior Flutter Developer. Planets orbiting a glowing sun.">
 </picture>
 
 I build mobile apps with Flutter, and I'm taking Dart further, into the backend services behind them.
